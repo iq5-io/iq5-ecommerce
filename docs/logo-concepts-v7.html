@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Margiro logo concepts v7</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213D;--brand:#1D4ED8;--deep:#132F7E;--bg:#F5F7FB;--line:#E5E9F0;--muted:#5E6A7D;--dark:#0D1630}
+body{margin:0;font-family:Geist,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:32px}
+h1{margin:0;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:14.5px;line-height:1.55;max-width:860px;margin:8px 0 28px}
+.c{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:26px;overflow:hidden}
+.top{display:grid;grid-template-columns:280px 1fr}
+.hero{display:grid;place-items:center;height:260px;border-right:1px solid var(--line);color:var(--ink)}
+.info{padding:24px 30px}
+.info .k{font-size:12px;font-weight:600;color:var(--brand);letter-spacing:.04em}
+.info h2{margin:4px 0 8px;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.info p{margin:0 0 10px;color:var(--muted);font-size:14.5px;line-height:1.55;max-width:640px}
+.big{display:flex;align-items:center;height:120px;color:var(--ink)}
+.cells{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line)}
+.cell{height:120px;display:grid;place-items:center;border-right:1px solid var(--line);position:relative;color:var(--ink)}
+.cell:last-child{border-right:0}
+.cell .t{position:absolute;left:12px;top:9px;font-size:11px;color:#8A94A6;font-weight:500}
+.dk{background:var(--dark);color:#fff}.dk .t{color:#7F8BA8}
+.small{display:flex;gap:16px;align-items:center}
+.app{width:32px;height:32px;border-radius:8px;display:grid;place-items:center}
+.hdr{border-top:1px solid var(--line);height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;font-size:14px;color:#33415C}
+.hdr nav{display:flex;gap:26px}.hdr .btn{border:1px solid #C9D5F5;color:var(--brand);border-radius:999px;padding:7px 16px;font-weight:500}
+.lk{display:inline-flex;align-items:center}
+.wm{font-weight:600;letter-spacing:-.04em;line-height:1;color:inherit;white-space:nowrap}
+.i{position:relative;display:inline-block}
+.i::after{content:"";position:absolute;left:50%;top:.115em;width:.18em;height:.18em;margin-left:-.09em;border-radius:50%;background:var(--dot,#1D4ED8)}
+.dk .wm{--dot:#8FB0FF}
+.tag{display:inline-block;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:#EAF0FE;color:var(--brand);margin-right:6px}
+</style></head><body><div class="wrap">
+<h1>Margiro · logo concepts v7</h1>
+<p class="lead">Built from your four favourites: Split M and Two peaks (v3), the kept dot and the rising m (v2). Four are refined, three are new combinations. The site's colours only. The blue dot becomes the recurring brand detail where it fits.</p>
+<div id="out"></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute">
+ <!-- 1 Split M, refined proportions -->
+ <symbol id="split" viewBox="0 0 32 32"><path d="M3 29V7.2c0-.9 1.1-1.3 1.7-.7L15 16.8V29Z" fill="var(--a,#14213D)"/><path d="M17.3 29V15.6L27.3 3.8c.6-.7 1.7-.3 1.7.6V29Z" fill="var(--b,#1D4ED8)"/></symbol>
+ <!-- 2 Two peaks, layered in the site's blues -->
+ <symbol id="peaks" viewBox="0 0 32 32"><path d="M2 28L12 11L22 28Z" fill="var(--c,#8FAAF2)"/><path d="M9 28L20.5 4L32 28Z" fill="var(--b,#1D4ED8)"/><path d="M9 28L14.84 15.82L22 28Z" fill="var(--a,#132F7E)"/></symbol>
+ <!-- 4 Rising m with the kept dot -->
+ <symbol id="rism" viewBox="0 0 32 32"><path d="M4 28V19.5a5 5 0 0 1 10 0V28M14 28V16a6 6 0 0 1 12 0v12" stroke="var(--a,#14213D)" stroke-width="3.6" fill="none"/><circle cx="26" cy="4.6" r="2.7" fill="var(--b,#1D4ED8)"/></symbol>
+ <!-- 5 Split M with the kept dot falling into the margin -->
+ <symbol id="splitdot" viewBox="0 0 32 32"><path d="M3 30V12.2c0-.9 1.1-1.3 1.7-.7L15 21.8V30Z" fill="var(--a,#14213D)"/><path d="M17.3 30V20.6L27.3 8.8c.6-.7 1.7-.3 1.7.6V30Z" fill="var(--a,#14213D)"/><circle cx="16.2" cy="7.4" r="3.2" fill="var(--b,#1D4ED8)"/></symbol>
+ <!-- 6 Line peaks: two overlapping peaks drawn as one fine line -->
+ <symbol id="linepk" viewBox="0 0 32 32"><path d="M2.5 27L11.5 12L20.5 27" stroke="var(--a,#14213D)" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 27L20.5 6L31 27" stroke="var(--b,#1D4ED8)" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M1.5 27H31" stroke="var(--a,#14213D)" stroke-width="2.6" stroke-linecap="round"/></symbol>
+ <!-- 7 Peak m: the rising m with pointed tops (rising m x two peaks) -->
+ <symbol id="peakm" viewBox="0 0 32 32"><path d="M3.5 28V17L9 11.5L14.5 17V28M14.5 28V13L21 6.5L27.5 13V28" stroke="var(--a,#14213D)" stroke-width="3.6" fill="none" stroke-linejoin="round"/><circle cx="21" cy="6.5" r="0" /><path d="M14.5 28V13L21 6.5L27.5 13V28" stroke="var(--b,#1D4ED8)" stroke-width="3.6" fill="none" stroke-linejoin="round"/></symbol>
+</svg>
+
+<script>
+const sym=(id,s,st='')=>`<svg width="${s}" height="${s}" style="${st}"><use href="#${id}"/></svg>`;
+const wm=(px,dot)=>dot?`<span class="wm" style="font-size:${px}px">marg<span class="i">ı</span>ro</span>`:`<span class="wm" style="font-size:${px}px">margiro</span>`;
+const lock=(c,px,st='')=>c.id?`<span class="lk" style="gap:${px*.34}px">${sym(c.id,px*1.15,st)}${wm(px,c.dot)}</span>`:wm(px,true);
+const dkst='--a:#fff;--b:#8FB0FF;--c:#4A66B8';
+const favM=`<svg width="16" height="16" viewBox="0 0 16 16"><text x="-.3" y="13" font-family="Geist" font-weight="600" font-size="15.5" fill="#14213D" letter-spacing="-.6">m</text><circle cx="14.1" cy="12" r="1.9" fill="#1D4ED8"/></svg>`;
+const favMw=(bg,fg,dot)=>`<span class="app" style="background:${bg};${bg==='#fff'?'box-shadow:0 0 0 1px #E5E9F0':''}"><svg width="24" height="24" viewBox="0 0 16 16"><text x="0.3" y="12.6" font-family="Geist" font-weight="600" font-size="14" fill="${fg}" letter-spacing="-.6">m</text><circle cx="13.6" cy="11.6" r="1.7" fill="${dot}"/></svg></span>`;
+const C=[
+ {id:'split',tag:'Refined',n:'1 · Split M',dot:false,idea:'Your v3 favourite, refined: softer tops, a cleaner gap, the right piece taller. Ink and cobalt. The gap is the margin; the blue side rises. Bold and solid, very legible at 16 px.'},
+ {id:'peaks',tag:'Refined',n:'2 · Two peaks',dot:false,idea:'Your v3 favourite, now in the site blues: a light peak, a cobalt peak, and the overlap in deep navy. Three tones give depth and premium layering; it reads as an M and as growth.'},
+ {id:null,tag:'Refined',n:'3 · The kept dot',dot:true,idea:'Your v2 favourite, refined: just the name, with the dot of the i in cobalt, the part of every sale you keep. For small sizes an "m" with the same blue dot. The quietest, most premium option.'},
+ {id:'rism',tag:'New · rising m + kept dot',n:'4 · Rising m',dot:true,idea:'The rising m (the second arch taller), drawn in ink, with the blue kept dot floating above its last stroke, just like the dot of the i in the name. Symbol and wordmark share the same detail.'},
+ {id:'splitdot',tag:'New · split M + kept dot',n:'5 · The dot in the margin',dot:true,idea:'The Split M in one ink colour, with the blue dot falling into the gap between the two pieces: what you keep lands in the margin. Same blue dot on the i of the name.'},
+ {id:'linepk',tag:'New · two peaks, as a line',n:'6 · Line peaks',dot:false,idea:'The two peaks drawn as one fine line on a baseline, the higher peak in cobalt. Lighter and more refined than the solid version, like an architect\'s drawing.'},
+ {id:'peakm',tag:'New · rising m x two peaks',n:'7 · Peak m',dot:false,idea:'The rising m with pointed tops: an m and two peaks at once, the higher one in cobalt. Crisp, with no rounded arches.'},
+];
+let h='';
+for(const c of C){
+ const hero=c.id?sym(c.id,150):`<span style="font-size:58px">${wm(58,true)}</span>`;
+ const fav=c.id?`${sym(c.id,16)}<span class="app" style="background:#fff;box-shadow:0 0 0 1px #E5E9F0">${sym(c.id,22)}</span><span class="app" style="background:#1D4ED8">${sym(c.id,22,'--a:#fff;--b:#BFD0FF;--c:#6F8FE8')}</span><span class="app" style="background:#0D1630">${sym(c.id,22,dkst)}</span>`
+   :`${favM}${favMw('#fff','#14213D','#1D4ED8')}${favMw('#1D4ED8','#fff','#BFD0FF')}${favMw('#0D1630','#fff','#8FB0FF')}`;
+ h+=`<section class="c"><div class="top"><div class="hero">${hero}</div>
+  <div class="info"><div class="k"><span class="tag">${c.tag}</span></div><h2>${c.n}</h2><p>${c.idea}</p><div class="big">${lock(c,48)}</div></div></div>
+  <div class="cells">
+   <div class="cell dk"><span class="t">Dark</span>${lock(c,30,dkst)}</div>
+   <div class="cell" style="--a:#14213D;--b:#14213D;--c:#14213D"><span class="t">One colour</span><span style="--dot:#14213D">${lock(c,30,'--a:#14213D;--b:#14213D;--c:#5A6478')}</span></div>
+   <div class="cell"><span class="t">16 px · 32 px app</span><div class="small">${fav}</div></div>
+  </div>
+  <div class="hdr">${lock(c,22)}<nav><span>What it does</span><span>One tool</span><span>Getting started</span><span>Questions</span></nav><span class="btn">Get started</span></div>
+ </section>`;
+}
+document.getElementById('out').innerHTML=h;
+</script>
+</body></html>

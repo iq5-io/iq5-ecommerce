@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Margiro logo concepts v2</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213D;--brand:#1D4ED8;--muted:#5E6A7D;--line:#E5E9F0}
+body{margin:0;font-family:Geist,system-ui,sans-serif;color:var(--ink);background:#F5F7FB;-webkit-font-smoothing:antialiased}
+h1{max-width:1240px;margin:32px auto 0;padding:0 32px;font-size:24px;font-weight:600;letter-spacing:-.02em}
+.sub{max-width:1240px;margin:6px auto 0;padding:0 32px;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:24px 32px 40px;max-width:1240px;margin:0 auto}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.card h2{margin:0 0 4px;font-size:18px;font-weight:600}
+.card p{margin:0 0 22px;color:var(--muted);font-size:14px;line-height:1.5}
+.hero{height:150px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);margin:0 -28px 18px}
+.row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.lock{display:inline-flex;align-items:center;gap:9px;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
+.dark{background:#0F1B3D;border-radius:10px;padding:12px 18px}
+.dark .lock{color:#fff}
+.tab{display:inline-flex;align-items:center;gap:8px;background:#EEF1F6;border-radius:8px 8px 0 0;padding:7px 14px;font-size:12.5px;color:#33415C}
+.wm{font-weight:600;letter-spacing:-.035em;color:var(--ink)}
+/* A: the kept dot (i tittle in blue) */
+.i{position:relative;display:inline-block}
+.i::after{content:"";position:absolute;left:50%;top:.19em;width:.19em;height:.19em;margin-left:-.095em;border-radius:50%;background:var(--brand)}
+.dark .i::after{background:#7FA2FF}
+</style></head><body>
+<h1>Margiro · logo concepts v2 (no box)</h1>
+<p class="sub">Each option: large, in the site header, on dark, and as a browser-tab icon at 16 px.</p>
+
+<svg width="0" height="0" style="position:absolute">
+  <!-- B: rising arches m -->
+  <symbol id="B" viewBox="0 0 36 32"><path d="M4 28V17a6 6 0 0 1 12 0v11M16 28V12a8 8 0 0 1 16 0v16" stroke="currentColor" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <!-- C: line M with arrow -->
+  <symbol id="C" viewBox="0 0 32 32"><path d="M5 27V8.5l10.5 11L27 6" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.5 5.5H27.5V12.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <!-- D: the kept slice -->
+  <symbol id="D" viewBox="0 0 32 32"><path d="M15 17V6A11 11 0 1 0 26 17Z" fill="currentColor"/><path d="M18 14V3A11 11 0 0 1 29 14Z" fill="#60A5FA"/></symbol>
+  <!-- E: dot + bar (m. monogram) -->
+  <symbol id="E" viewBox="0 0 32 32"><path d="M5 26V14.5a4.5 4.5 0 0 1 9 0V26M14 26V14.5a4.5 4.5 0 0 1 9 0V26" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="27.5" cy="25.5" r="2.6" fill="#1D4ED8"/></symbol>
+</svg>
+
+<div class="grid">
+
+<!-- A -->
+<div class="card"><h2>A · The kept dot</h2>
+<p>Just the name. The dot on the i is brand blue: the part of every sale you keep. The quietest, most premium option, like Stripe or Linear.</p>
+<div class="hero"><span class="wm" style="font-size:64px">marg<span class="i">ı</span>ro</span></div>
+<div class="row">
+ <span class="wm" style="font-size:22px">marg<span class="i">ı</span>ro</span>
+ <span class="dark"><span class="wm" style="font-size:22px;color:#fff">marg<span class="i">ı</span>ro</span></span>
+ <span class="tab"><svg width="16" height="16" viewBox="0 0 16 16"><text x="0" y="13" font-family="Geist" font-weight="700" font-size="16" fill="#14213D">m</text><circle cx="14" cy="12" r="2" fill="#1D4ED8"/></svg>Margiro</span>
+</div></div>
+
+<!-- B -->
+<div class="card"><h2>B · Rising m</h2>
+<p>A lowercase m drawn as two arches, the second taller: sales growing into profit. One clean line, friendly, works alone as an app icon.</p>
+<div class="hero"><span class="lock" style="font-size:56px;gap:18px"><svg width="72" height="64" style="color:#1D4ED8"><use href="#B"/></svg>margiro</span></div>
+<div class="row">
+ <span class="lock" style="font-size:22px"><svg width="28" height="25" style="color:#1D4ED8"><use href="#B"/></svg>margiro</span>
+ <span class="dark"><span class="lock" style="font-size:22px"><svg width="28" height="25" style="color:#7FA2FF"><use href="#B"/></svg>margiro</span></span>
+ <span class="tab"><svg width="18" height="16" style="color:#1D4ED8"><use href="#B"/></svg>Margiro</span>
+</div></div>
+
+<!-- C -->
+<div class="card"><h2>C · Line M</h2>
+<p>The Rising M you chose, freed from the box: one blue line, the last stroke becoming an arrow. Bolder and more "growth".</p>
+<div class="hero"><span class="lock" style="font-size:56px;gap:16px"><svg width="60" height="60" style="color:#1D4ED8"><use href="#C"/></svg>Margiro</span></div>
+<div class="row">
+ <span class="lock" style="font-size:22px"><svg width="24" height="24" style="color:#1D4ED8"><use href="#C"/></svg>Margiro</span>
+ <span class="dark"><span class="lock" style="font-size:22px"><svg width="24" height="24" style="color:#7FA2FF"><use href="#C"/></svg>Margiro</span></span>
+ <span class="tab"><svg width="16" height="16" style="color:#1D4ED8"><use href="#C"/></svg>Margiro</span>
+</div></div>
+
+<!-- D -->
+<div class="card"><h2>D · The kept slice</h2>
+<p>A sale as a circle, with one slice lifted out: the part you keep. Says "real profit" at a glance; a solid shape, strong at small sizes.</p>
+<div class="hero"><span class="lock" style="font-size:56px;gap:16px"><svg width="60" height="60" style="color:#1D4ED8"><use href="#D"/></svg>margiro</span></div>
+<div class="row">
+ <span class="lock" style="font-size:22px"><svg width="24" height="24" style="color:#1D4ED8"><use href="#D"/></svg>margiro</span>
+ <span class="dark"><span class="lock" style="font-size:22px"><svg width="24" height="24" style="color:#fff"><use href="#D"/></svg>margiro</span></span>
+ <span class="tab"><svg width="16" height="16" style="color:#1D4ED8"><use href="#D"/></svg>Margiro</span>
+</div></div>
+
+<!-- E -->
+<div class="card"><h2>E · m. monogram</h2>
+<p>An ink m with a blue full stop: calm and confident, "done, settled". Pairs with the A wordmark as its small icon.</p>
+<div class="hero"><span class="lock" style="font-size:56px;gap:16px"><svg width="60" height="60" style="color:#14213D"><use href="#E"/></svg>margiro</span></div>
+<div class="row">
+ <span class="lock" style="font-size:22px"><svg width="24" height="24" style="color:#14213D"><use href="#E"/></svg>margiro</span>
+ <span class="dark"><span class="lock" style="font-size:22px"><svg width="24" height="24" style="color:#fff"><use href="#E"/></svg>margiro</span></span>
+ <span class="tab"><svg width="16" height="16" style="color:#14213D"><use href="#E"/></svg>Margiro</span>
+</div></div>
+
+<!-- F -->
+<div class="card"><h2>F · Plain wordmark</h2>
+<p>The baseline: the name alone, capital M, all ink. Clean, but nothing to remember it by.</p>
+<div class="hero"><span class="wm" style="font-size:64px">Margiro</span></div>
+<div class="row">
+ <span class="wm" style="font-size:22px">Margiro</span>
+ <span class="dark"><span class="lock" style="font-size:22px">Margiro</span></span>
+ <span class="tab"><svg width="16" height="16" viewBox="0 0 16 16"><text x="1" y="13.5" font-family="Geist" font-weight="700" font-size="15" fill="#14213D">M</text></svg>Margiro</span>
+</div></div>
+
+</div></body></html>
