@@ -5,8 +5,9 @@ The public one-page marketing site: smart pricing, real profit and daily insight
 `index.html` is the site, with `privacy.html` and `terms.html` beside it: static HTML with inline CSS and a few lines of JS (mobile menu, header on scroll, current
 section in the menu). No build step; open the file or serve the folder with any static host.
 
-The message follows `docs/website-brief-v3.md`; the look follows `docs/design-language.md`. The product is
-**Margiro**; why is in the product overview's "Brand name" section.
+The message follows `website-brief.md`; the look follows `website-design-language.md`; the product is **Margiro**,
+and why is in the product overview's "Brand name" section. All three are in the AmazonSp project's
+`app.workspace/business-plan/`.
 
 ## Before launch
 
@@ -25,11 +26,6 @@ The message follows `docs/website-brief-v3.md`; the look follows `docs/design-la
   the right (the gap is the margin), beside "margiro" in lowercase Geist semi-bold (header, the "One tool" card, legal
   pages, favicon). The logo files are in `brand/`: SVG (the master) and PNG with a transparent background, each in
   full colour, white (for dark backgrounds) and one colour (SVG); `favicon.ico` and `apple-touch-icon.png`. The
-  wordmark in the files is drawn as outlines, so it needs no font installed. The concepts are in
-  `docs/logo-concepts-v*.html` (chosen: v7, option 1). A designer can refine it for launch; add an Open Graph image.
+  wordmark in the files is drawn as outlines, so it needs no font installed. A designer can refine it for launch;
+  add an Open Graph image.
 - **Social proof.** Add a real seller quote or a real count once there are early users; nothing invented.
-
-## Docs
-
-`docs/` holds the working files: the message brief (`website-brief-v3.md`), the design language
-(`design-language.md`), and earlier briefs and reviews kept for reference. It is not published with the page.

@@ -13,21 +13,21 @@
 <style>
 :root { --ink: #14213D; --ink-2: #33415C; --muted: #5E6A7D; --line: #E5E9F0; --brand: #1D4ED8; --brand-soft: #EAF0FE; --warn-soft: #FFF4E0; --warn-ink: #8A4B00; color-scheme: light; }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: #fff; color: var(--ink); font-family: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
 a { color: var(--brand); }
-.wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
 header { border-bottom: 1px solid var(--line); }
 .nav { display: flex; justify-content: space-between; align-items: center; height: 64px; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 .logo { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 21px; letter-spacing: -0.04em; color: var(--ink); text-decoration: none; }
 .logo i { display: grid; place-items: center; }
 .back { font-size: 14px; font-weight: 500; text-decoration: none; }
-main.wrap { padding: 56px 24px 80px; }
-h1 { font-size: clamp(32px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.03em; font-weight: 500; margin: 0; }
-.updated { color: var(--muted); font-size: 14px; margin-top: 8px; }
+main.wrap { padding: 48px 24px 72px; }
+h1 { font-size: clamp(28px, 3.2vw, 34px); line-height: 1.15; letter-spacing: -0.03em; font-weight: 500; margin: 0; }
+.updated { color: var(--muted); font-size: 13px; margin-top: 8px; }
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding: 0; list-style: none; }
-.badges li { margin: 0; font-size: 12.5px; font-weight: 500; color: var(--brand); background: var(--brand-soft); padding: 3px 10px; border-radius: 999px; }
-h2 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; margin: 40px 0 8px; }
-h3 { font-size: 16px; font-weight: 600; margin: 20px 0 4px; }
+.badges li { margin: 0; font-size: 12px; font-weight: 500; color: var(--brand); background: var(--brand-soft); padding: 3px 10px; border-radius: 999px; }
+h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; margin: 36px 0 6px; }
+h3 { font-size: 15px; font-weight: 600; margin: 18px 0 4px; }
 p, li { color: var(--ink-2); }
 ul { padding-left: 20px; }
 li + li { margin-top: 4px; }
@@ -43,11 +43,12 @@ footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; co
 .lead { color: var(--muted); margin-top: 6px; }
 .pcard { padding-top: 8px; }
 .pcard + .pcard { margin-top: 8px; border-top: 1px solid var(--line); }
-.pcard h3 { font-size: 15.5px; }
-.note { margin: 16px 0; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); color: var(--ink-2); font-size: 15px; }
+.pcard h3 { font-size: 14.5px; }
+h3 + p { margin-top: 0; }
+.note { margin: 16px 0; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); color: var(--ink-2); font-size: 14px; }
 .note.warn { background: var(--warn-soft); color: var(--warn-ink); }
 .checks { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.checks li { margin: 0; font-size: 14px; font-weight: 500; }
+.checks li { margin: 0; font-size: 13px; font-weight: 500; }
 .checks li::before { content: "✓ "; color: #15803D; font-weight: 600; }
 </style>
 </head>
