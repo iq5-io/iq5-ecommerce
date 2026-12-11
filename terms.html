@@ -11,56 +11,114 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root { --ink: #14213D; --ink-2: #33415C; --muted: #5E6A7D; --line: #E5E9F0; --brand: #1D4ED8; --brand-soft: #EAF0FE; --warn-soft: #FFF4E0; --warn-ink: #8A4B00; color-scheme: light; }
+/* Same tokens and type as index.html */
+:root {
+  --ink: #14213D; --ink-2: #2A3751; --muted: #4D586B; --line: #E5E9F0; --card-line: #E3E8F0;
+  --brand: #1D4ED8; --brand-hover: #1A43BF; --brand-soft: #EAF0FE; --surface-2: #F5F7FB; --night: #0B1633;
+  --warn-soft: #FFF4E0; --warn-ink: #8A4B00; --good: #15803D;
+  --wrap: 1180px; --gutter: 24px; color-scheme: light;
+}
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: #fff; color: var(--ink); font-family: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 a { color: var(--brand); }
-.wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
-header { border-bottom: 1px solid var(--line); }
-.nav { display: flex; justify-content: space-between; align-items: center; height: 64px; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 8px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 50; }
+.skip:focus { left: 12px; }
+.container { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+.wrap { max-width: 800px; margin: 0 auto; padding: 0 var(--gutter); }
+
+/* header: as on the home page */
+header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.nav { display: flex; justify-content: space-between; align-items: center; height: 64px; gap: 24px; }
 .logo { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 21px; letter-spacing: -0.04em; color: var(--ink); text-decoration: none; }
 .logo i { display: grid; place-items: center; }
-.back { font-size: 14px; font-weight: 500; text-decoration: none; }
-main.wrap { padding: 48px 24px 72px; }
-h1 { font-size: clamp(28px, 3.2vw, 34px); line-height: 1.15; letter-spacing: -0.03em; font-weight: 500; margin: 0; }
-.updated { color: var(--muted); font-size: 13px; margin-top: 8px; }
-.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding: 0; list-style: none; }
-.badges li { margin: 0; font-size: 12px; font-weight: 500; color: var(--brand); background: var(--brand-soft); padding: 3px 10px; border-radius: 999px; }
-h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; margin: 36px 0 6px; }
-h3 { font-size: 15px; font-weight: 600; margin: 18px 0 4px; }
-p, li { color: var(--ink-2); }
-ul { padding-left: 20px; }
-li + li { margin-top: 4px; }
-.ph { background: #FFF1C2; color: #6B4400; padding: 0 4px; border-radius: 4px; }
-.review { margin-bottom: 32px; padding: 14px 18px; border-radius: 12px; background: var(--warn-soft); color: var(--warn-ink); font-size: 14px; line-height: 1.6; }
-.review ul { margin: 6px 0 0; }
-.review li { color: var(--warn-ink); }
-footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; color: var(--muted); }
-.foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
-.foot nav { display: flex; gap: 24px; }
-.foot a { color: var(--muted); text-decoration: none; }
-.foot a:hover { color: var(--ink); }
-.lead { color: var(--muted); margin-top: 6px; }
-.pcard { padding-top: 8px; }
-.pcard + .pcard { margin-top: 8px; border-top: 1px solid var(--line); }
-.pcard h3 { font-size: 14.5px; }
+.nav nav { display: flex; gap: 8px; font-size: 15px; font-weight: 500; }
+.nav nav a { color: var(--ink-2); text-decoration: none; padding: 8px 14px; border-radius: 999px; }
+.nav nav a:hover { background: var(--surface-2); color: var(--ink); }
+.nav-right { display: flex; align-items: center; gap: 8px; }
+.nav-login { font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 999px; }
+.nav-login:hover { background: var(--surface-2); }
+.nav-cta { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid #C9D6F7; font-size: 15px; font-weight: 600; color: var(--brand); text-decoration: none; }
+.nav-cta:hover { background: var(--brand-soft); border-color: transparent; }
+
+/* page head: the home page's soft blue */
+.doc-head { position: relative; overflow: hidden; background: #F8FAFE; border-bottom: 1px solid var(--line); padding: 64px 0 48px; }
+.doc-head::before { content: ""; position: absolute; width: 900px; height: 900px; right: -360px; top: -420px; border-radius: 50%; background: radial-gradient(closest-side, #DCE6FD, rgba(220,230,253,.4) 60%, rgba(248,250,254,0)); pointer-events: none; }
+.doc-head .wrap { position: relative; }
+h1 { margin: 0; font-size: clamp(34px, 4vw, 48px); line-height: 1.1; letter-spacing: -0.035em; font-weight: 600; text-wrap: balance; }
+.lead { margin: 14px 0 0; font-size: 18px; line-height: 1.55; color: var(--ink-2); }
+.updated { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+.badges li { margin: 0; font-size: 13px; font-weight: 500; color: var(--ink-2); background: #fff; border: 1px solid #DCE3EE; padding: 4px 12px; border-radius: 999px; }
+
+/* sections */
+main.wrap { padding: 24px var(--gutter) 96px; }
+.pcard { padding: 36px 0 32px; }
+.pcard + .pcard { border-top: 1px solid var(--line); }
+h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; }
+h3 { margin: 22px 0 4px; font-size: 17px; line-height: 1.4; font-weight: 600; color: var(--ink); }
 h3 + p { margin-top: 0; }
-.note { margin: 16px 0; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); color: var(--ink-2); font-size: 14px; }
+p { margin: 0 0 12px; }
+p, li { color: var(--ink-2); }
+strong { color: var(--ink); font-weight: 600; }
+ul { margin: 8px 0 12px; padding-left: 22px; }
+li + li { margin-top: 6px; }
+li::marker { color: #9AA6BA; }
+.note { margin: 20px 0 4px; padding: 16px 20px; border-radius: 14px; background: var(--brand-soft); color: var(--ink-2); font-size: 15px; line-height: 1.6; }
 .note.warn { background: var(--warn-soft); color: var(--warn-ink); }
-.checks { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.checks li { margin: 0; font-size: 13px; font-weight: 500; }
-.checks li::before { content: "✓ "; color: #15803D; font-weight: 600; }
+.note.warn strong { color: var(--warn-ink); }
+
+/* closing compliance box */
+.verified { margin-top: 24px; padding: 28px 28px 24px; border: 1px solid var(--card-line); border-radius: 20px; background: var(--surface-2); }
+.verified h2 { font-size: 20px; margin-bottom: 6px; }
+.checks { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.checks li { margin: 0; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--ink); background: #fff; border: 1px solid var(--card-line); padding: 6px 14px 6px 8px; border-radius: 999px; }
+.checks li::before { content: "✓"; width: 20px; height: 20px; border-radius: 50%; background: #E3F4E8; color: var(--good); font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+
+/* footer: as on the home page */
+.site-foot { background: var(--night); color: rgba(255,255,255,.6); font-size: 15px; }
+.foot-in { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding: 32px 0; }
+.foot-in .logo { color: #fff; font-size: 19px; }
+.foot-in nav { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+.site-foot a { color: rgba(255,255,255,.6); text-decoration: none; }
+.site-foot a:hover, .site-foot a[aria-current="page"] { color: #fff; }
+.foot-co { margin: 0; padding: 0 0 32px; font-size: 13px; color: rgba(255,255,255,.5); }
+.site-foot .foot-co a { color: rgba(255,255,255,.75); text-decoration: underline; text-decoration-color: rgba(255,255,255,.3); text-underline-offset: 3px; }
+.site-foot .foot-co a:hover { color: #fff; text-decoration-color: rgba(255,255,255,.6); }
+
+@media (max-width: 960px) { .nav nav { display: none; } }
+@media (max-width: 640px) {
+  :root { --gutter: 16px; }
+  .nav-login { display: none; }
+  .doc-head { padding: 40px 0 32px; }
+  .lead { font-size: 17px; }
+  h2 { font-size: 21px; }
+  .pcard { padding: 28px 0 24px; }
+  .verified { padding: 22px 18px 18px; }
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header>
-  <div class="nav">
+  <div class="container nav">
     <a href="index.html" class="logo" aria-label="Margiro home"><i aria-hidden="true"><svg width="26" height="26" viewBox="0 0 32 32"><path d="M3 29V7.2c0-.9 1.1-1.3 1.7-.7L15 16.8V29Z" fill="#14213D"/><path d="M17.3 29V15.6L27.3 3.8c.6-.7 1.7-.3 1.7.6V29Z" fill="#1D4ED8"/></svg></i>margiro</a>
-    <a href="index.html" class="back">← Back to the site</a>
+    <nav aria-label="Main">
+      <a href="index.html#what">What it does</a>
+      <a href="index.html#why">One tool</a>
+      <a href="index.html#start">Getting started</a>
+      <a href="index.html#faq">Questions</a>
+    </nav>
+    <div class="nav-right">
+      <a href="https://app.margiro.com/login" class="nav-login">Log in</a>
+      <a href="https://app.margiro.com/signup" class="nav-cta">Get started</a>
+    </div>
   </div>
 </header>
 
-<main class="wrap">
+<section class="doc-head">
+  <div class="wrap">
    <h1>Margiro Terms of Service</h1>
   <p class="lead">Fully compliant with Amazon SP-API Acceptable Use Policy and Data Protection Policy</p>
   
@@ -71,6 +129,10 @@ h3 + p { margin-top: 0; }
   <li>GDPR Compliant</li>
   <li>Transparent Services</li>
   </ul>
+  </div>
+</section>
+
+<main class="wrap" id="main">
   <section class="pcard">
   <h2>1. Introduction &amp; Scope</h2>
   <p>These Terms of Service govern the use of Margiro&#x27;s AI-powered eCommerce optimization platform for Amazon sellers. Margiro (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) provides services exclusively to authorized Amazon sellers in compliance with Amazon&#x27;s Selling Partner API (SP-API) Acceptable Use Policy (AUP), Data Protection Policy (DPP), and applicable laws. We provides insights only for the seller&#x27;s own authorized Amazon account. No data from other sellers or Amazon retail is accessed or used.</p>
@@ -265,27 +327,33 @@ h3 + p { margin-top: 0; }
   </section>
   <section class="pcard">
   <h2>11. Contact Information</h2>
+  <p>Margiro is operated by IQ5 B.V., Geurdeland 17G, 6673DR Andelst, Netherlands.</p>
   <p>For questions about these terms or compliance concerns:</p>
   <ul>
   <li><strong>General Support:</strong>
-  <a href="mailto:support@margiro.com">support@margiro.com</a></li>
+  <a href="mailto:support@iq5.io">support@iq5.io</a></li>
   <li><strong>Compliance Questions:</strong>
-  <a href="mailto:compliance@margiro.com">compliance@margiro.com</a></li>
+  <a href="mailto:compliance@iq5.io">compliance@iq5.io</a></li>
   <li><strong>Legal Inquiries:</strong>
-  <a href="mailto:legal@margiro.com">legal@margiro.com</a></li>
+  <a href="mailto:legal@iq5.io">legal@iq5.io</a></li>
   <li><strong>Security Concerns:</strong>
-  <a href="mailto:security@margiro.com">security@margiro.com</a></li>
+  <a href="mailto:security@iq5.io">security@iq5.io</a></li>
   </ul>
   </section>
+  <section class="verified">
   <h2>Amazon AUP Compliance Verified</h2>
   <p>Margiro maintains full compliance with Amazon SP-API Acceptable Use Policy requirements</p>
   <ul class="checks"><li class="ck">Service Transparency</li><li class="ck">No Policy Workarounds</li><li class="ck">Authorized Use Only</li><li class="ck">Data Accuracy</li><li class="ck">Quality Services</li><li class="ck">Compliance Monitoring</li></ul>
+  </section>
 </main>
 
-<footer>
-  <div class="foot">
-    <span>© 2026 Margiro</span>
-    <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a></nav>
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-in">
+      <a href="index.html" class="logo" aria-label="Margiro home"><i aria-hidden="true"><svg width="22" height="22" viewBox="0 0 32 32"><path d="M3 29V7.2c0-.9 1.1-1.3 1.7-.7L15 16.8V29Z" fill="#FFFFFF"/><path d="M17.3 29V15.6L27.3 3.8c.6-.7 1.7-.3 1.7.6V29Z" fill="#8FB0FF"/></svg></i>margiro</a>
+      <nav aria-label="Footer"><a href="mailto:info@iq5.io">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a><span>© 2026 IQ5 B.V.</span></nav>
+    </div>
+    <p class="foot-co">Margiro is operated by <a href="https://iq5.io">IQ5 B.V.</a>, Geurdeland 17G, 6673DR Andelst, Netherlands · Chamber of Commerce (KvK): 97875058 · VAT: NL868270581B01</p>
   </div>
 </footer>
 </body>
