@@ -13,7 +13,8 @@ and why is in the product overview's "Brand name" section. All three are in the 
 ## Before launch
 
 - **Domain.** The site uses margiro.com: the page at `https://margiro.com/` (canonical and Open Graph URL), the
-  platform at `app.margiro.com` ("Get started" goes to `/signup`, "Log in" to `/login`, the portal's routes). Emails
+  platform at `app.margiro.com` ("Get started" goes to `/signup`, "Log in" to `/login`, the portal's routes; every
+  such link is commented out until the portal runs there: search the pages for `app.margiro.com`). Emails
   are the company's `@iq5.io` addresses, the same as on iq5.io (`info@` in the FAQ; `privacy@`, `support@`,
   `compliance@`, `legal@`, `security@` in the legal pages). The domain is registered at Namecheap, with its DNS to be
   served by Route 53. Still to do: host the portal at `app.margiro.com` and clear the trademark (EUIPO, USPTO).
